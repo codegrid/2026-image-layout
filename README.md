@@ -15,6 +15,7 @@ CodeGrid「縦横比のそろわない画像を枠に収める」シリーズの
 | 07/ | ぼかした画像を暗くし、彩度を下げる | [プレビュー](https://codegrid.github.io/2026-image-layout/07/) |
 | 08/ | maskで写真の端をなじませる | [プレビュー](https://codegrid.github.io/2026-image-layout/08/) |
 | 09/ | 装飾の画像はbackground-imageで敷く | [プレビュー](https://codegrid.github.io/2026-image-layout/09/) |
+| 10/ | ぼかした画像を背景画像で敷く | [プレビュー](https://codegrid.github.io/2026-image-layout/10/) |
 
 ## 関連記事
 
